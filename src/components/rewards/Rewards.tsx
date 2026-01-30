@@ -5,7 +5,7 @@ import Typography from '@material-ui/core/Typography';
 import Paper from '@material-ui/core/Paper';
 import Card from '@material-ui/core/Card';
 import CardContent from '@material-ui/core/CardContent';
-import * as anchor from '@project-serum/anchor';
+import * as trezoaanchor from '@trezoa-serum/trezoaanchor';
 import { useWallet } from '../../components/common/WalletProvider';
 import { State as StoreState } from '../../store/reducer';
 import { ActionType } from '../../store/actions';
@@ -45,7 +45,7 @@ export default function Rewards() {
   useEffect(() => {
     (async () => {
       // TODO: need to chop up the calls here, for reward vendors > 100 entires.
-      const accounts = await anchor.utils.getMultipleAccounts(
+      const accounts = await trezoaanchor.utils.getMultipleAccounts(
         registryClient.provider.connection,
         events.map(m => m.vendor),
       );

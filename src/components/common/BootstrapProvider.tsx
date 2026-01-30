@@ -7,13 +7,13 @@ import React, {
 import * as BufferLayout from 'buffer-layout';
 import { useDispatch, useSelector } from 'react-redux';
 import { useSnackbar } from 'notistack';
-import { Connection, PublicKey } from '@solana/web3.js';
-import { TOKEN_PROGRAM_ID } from '@solana/spl-token';
+import { Connection, PublicKey } from '@trezoa/web3.js';
+import { TOKEN_PROGRAM_ID } from '@trezoa/tpl-token';
 import {
   parseMintAccount,
   parseTokenAccount,
-} from '@project-serum/common';
-import * as anchor from '@project-serum/anchor';
+} from '@trezoa-serum/common';
+import * as trezoaanchor from '@trezoa-serum/trezoaanchor';
 import { State as StoreState, ProgramAccount } from '../../store/reducer';
 import { ActionType } from '../../store/actions';
 import { useWallet } from './WalletProvider';
@@ -134,7 +134,7 @@ export async function refreshAccounts({
 
     // All registrars.
     const registrars: ProgramAccount[] = (
-      await anchor.utils.getMultipleAccounts(
+      await trezoaanchor.utils.getMultipleAccounts(
         registryClient.provider.connection,
         registrarAddresses,
       )
@@ -151,7 +151,7 @@ export async function refreshAccounts({
 
     // Mint for each registrar.
     const mints: ProgramAccount[] = (
-      await anchor.utils.getMultipleAccounts(
+      await trezoaanchor.utils.getMultipleAccounts(
         registryClient.provider.connection,
         registrars.map(r => r.account.mint),
       )
@@ -165,7 +165,7 @@ export async function refreshAccounts({
 
     // Reward queues for each registrar.
     const rewardQs = (
-      await anchor.utils.getMultipleAccounts(
+      await trezoaanchor.utils.getMultipleAccounts(
         registryClient.provider.connection,
         registrars.map(r => r.account.rewardEventQ),
       )
@@ -221,7 +221,7 @@ export async function refreshAccounts({
     );
     const memberAddresses: PublicKey[] = members.map(m => m.memberPublicKey);
     const memberAccounts: ProgramAccount[] = (
-      await anchor.utils.getMultipleAccounts(
+      await trezoaanchor.utils.getMultipleAccounts(
         registryClient.provider.connection,
         memberAddresses,
       )
@@ -273,7 +273,7 @@ export async function refreshAccounts({
       .map(r => r.account.mint)
       .concat(registrars.map(r => r.account.poolMint));
     const mints = (
-      await anchor.utils.getMultipleAccounts(
+      await trezoaanchor.utils.getMultipleAccounts(
         registryClient.provider.connection,
         mintAddresses,
       )
@@ -520,7 +520,7 @@ export async function fetchAndDispatchMemberAccounts(
   connection: any,
 ) {
   let accounts = (
-    await anchor.utils.getMultipleAccounts(connection, [
+    await trezoaanchor.utils.getMultipleAccounts(connection, [
       memberAccount.account.balances.vault,
       memberAccount.account.balances.vaultStake,
       memberAccount.account.balances.vaultPw,

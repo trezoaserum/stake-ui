@@ -3,7 +3,7 @@ import { useSelector } from "react-redux";
 import BN from "bn.js";
 import Select from "@material-ui/core/Select";
 import MenuItem from "@material-ui/core/MenuItem";
-import { PublicKey } from "@solana/web3.js";
+import { PublicKey } from "@trezoa/web3.js";
 import { State as StoreState } from "../../store/reducer";
 import { toDisplay } from "../../utils/tokens";
 

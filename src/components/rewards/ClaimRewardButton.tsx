@@ -7,9 +7,9 @@ import {
   PublicKey,
   SYSVAR_RENT_PUBKEY,
   SYSVAR_CLOCK_PUBKEY,
-} from '@solana/web3.js';
-import { TokenInstructions } from '@project-serum/serum';
-import { createTokenAccountInstrs } from '@project-serum/common';
+} from '@trezoa/web3.js';
+import { TokenInstructions } from '@trezoa-serum/serum';
+import { createTokenAccountInstrs } from '@trezoa-serum/common';
 import { useWallet } from '../../components/common/WalletProvider';
 import * as notification from '../common/Notification';
 import OwnedTokenAccountsSelect from '../common/OwnedTokenAccountsSelect';

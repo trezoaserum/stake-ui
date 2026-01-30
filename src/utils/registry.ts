@@ -1,12 +1,12 @@
-import { Transaction, PublicKey, Account } from '@solana/web3.js';
-import * as serumCmn from '@project-serum/common';
-import * as anchor from '@project-serum/anchor';
+import { Transaction, PublicKey, Account } from '@trezoa/web3.js';
+import * as serumCmn from '@trezoa-serum/common';
+import * as trezoaanchor from '@trezoa-serum/trezoaanchor';
 
 export async function registrarSigner(
   programId: PublicKey,
   registrar: PublicKey,
 ): Promise<{ publicKey: PublicKey; nonce: number }> {
-  const [publicKey, nonce] = await anchor.web3.PublicKey.findProgramAddress(
+  const [publicKey, nonce] = await trezoaanchor.web3.PublicKey.findProgramAddress(
     [registrar.toBuffer()],
     programId,
   );
@@ -21,7 +21,7 @@ export async function memberSigner(
   registrar: PublicKey,
   member: PublicKey,
 ): Promise<{ publicKey: PublicKey; nonce: number }> {
-  const [publicKey, nonce] = await anchor.web3.PublicKey.findProgramAddress(
+  const [publicKey, nonce] = await trezoaanchor.web3.PublicKey.findProgramAddress(
     [registrar.toBuffer(), member.toBuffer()],
     programId,
   );
@@ -36,7 +36,7 @@ export async function vendorSigner(
   registrar: PublicKey,
   vendor: PublicKey,
 ): Promise<{ publicKey: PublicKey; nonce: number }> {
-  const [publicKey, nonce] = await anchor.web3.PublicKey.findProgramAddress(
+  const [publicKey, nonce] = await trezoaanchor.web3.PublicKey.findProgramAddress(
     [registrar.toBuffer(), vendor.toBuffer()],
     programId,
   );
@@ -50,12 +50,12 @@ export async function vendorSigner(
 // a UX convenience. Each member address is a deterministic function of the
 // program, beneficiary, and this (constant) seed.
 export async function memberSeed(registrar: PublicKey): Promise<string> {
-  const seed = await anchor.utils.sha256(`${registrar.toString()}:Member`);
-  // The max length of seeds allowed by Solana is 32.
+  const seed = await trezoaanchor.utils.sha256(`${registrar.toString()}:Member`);
+  // The max length of seeds allowed by Trezoa is 32.
   return seed.slice(0, 32);
 }
 
-// Creates all the SPL otken vaults needed for constructing a `Member` account.
+// Creates all the TPL otken vaults needed for constructing a `Member` account.
 export async function createBalanceSandbox(
   provider: serumCmn.Provider,
   r: any,

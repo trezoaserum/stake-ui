@@ -1,4 +1,4 @@
-import { Idl } from '@project-serum/anchor';
+import { Idl } from '@trezoa-serum/trezoaanchor';
 
 const idl: Idl = {
   version: '0.0.0',

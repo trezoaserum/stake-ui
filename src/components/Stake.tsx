@@ -6,7 +6,7 @@ import {
   Account,
   SYSVAR_RENT_PUBKEY,
   SYSVAR_CLOCK_PUBKEY,
-} from '@solana/web3.js';
+} from '@trezoa/web3.js';
 import Table from '@material-ui/core/Table';
 import TableHead from '@material-ui/core/TableHead';
 import TableBody from '@material-ui/core/TableBody';
@@ -24,8 +24,8 @@ import CardContent from '@material-ui/core/CardContent';
 import CardHeader from '@material-ui/core/CardHeader';
 import FormControl from '@material-ui/core/FormControl';
 import Typography from '@material-ui/core/Typography';
-import { u64 } from '@solana/spl-token';
-import { TokenInstructions } from '@project-serum/serum';
+import { u64 } from '@trezoa/tpl-token';
+import { TokenInstructions } from '@trezoa-serum/serum';
 import { useWallet } from '../components/common/WalletProvider';
 import { ViewTransactionOnExplorerButton } from '../components/common/Notification';
 import { State as StoreState, ProgramAccount } from '../store/reducer';

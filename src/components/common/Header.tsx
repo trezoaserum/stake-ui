@@ -19,7 +19,7 @@ import {
   WalletDialogProvider,
   WalletDisconnectButton,
   WalletMultiButton,
-} from "@solana/wallet-adapter-material-ui";
+} from "@trezoa/wallet-adapter-material-ui";
 import { Popper, MenuList, MenuItem, Grow } from "@material-ui/core";
 import { refreshAccounts } from "./BootstrapProvider";
 import { networks } from "../../store/config";
@@ -74,13 +74,13 @@ export default function Header(props: HeaderProps) {
             <BarButton label="Lockup" hrefClient="/lockup" />
             <BarButton
               label="Multisig"
-              href="https://multisig.projectserum.com"
+              href="https://multisig.trezoaserum.com"
             />
-            <BarButton label="Trade" href="https://dex.projectserum.com" />
+            <BarButton label="Trade" href="https://dex.trezoaserum.com" />
             {network.srmFaucet && (
               <BarButton
                 label="Faucet"
-                href="https://www.spl-token-ui.com/#/token-faucets"
+                href="https://www.tpl-token-ui.com/#/token-faucets"
               />
             )}
           </div>
@@ -166,7 +166,7 @@ function SerumLogoButton() {
               height: "35px",
             }}
             alt="Logo"
-            src="http://dex.projectserum.com/static/media/logo.49174c73.svg"
+            src="http://dex.trezoaserum.com/static/media/logo.49174c73.svg"
           />
         </div>
       </Button>

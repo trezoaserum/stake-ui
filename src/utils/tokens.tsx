@@ -6,8 +6,8 @@ import React, {
   useEffect,
 } from 'react';
 import BN from 'bn.js';
-import { PublicKey } from '@solana/web3.js';
-import { TokenListProvider, TokenInfo } from '@solana/spl-token-registry';
+import { PublicKey } from '@trezoa/web3.js';
+import { TokenListProvider, TokenInfo } from '@trezoa/tpl-token-registry';
 import { networks } from '../store/config';
 
 const TokenListContext = React.createContext<TokenListContextValues>({

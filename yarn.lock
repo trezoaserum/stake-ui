@@ -1654,13 +1654,13 @@
     schema-utils "^2.6.5"
     source-map "^0.7.3"
 
-"@project-serum/anchor@^0.4.6":
+"@trezoa-serum/trezoaanchor@^0.4.6":
   version "0.4.6"
-  resolved "https://registry.yarnpkg.com/@project-serum/anchor/-/anchor-0.4.6.tgz#69985f2a028ce8e02f3def8bd97a9f46d39fd4bd"
+  resolved "https://registry.yarnpkg.com/@trezoa-serum/trezoaanchor/-/trezoaanchor-0.4.6.tgz#69985f2a028ce8e02f3def8bd97a9f46d39fd4bd"
   integrity sha512-Hjt8tJ9tCGnpBQy0akPCuyAdQf6Yyf7tZ/pPw40Wnwty+5qnGUh/1kDfBu68QN9Akm8Ul3ixkr2sUySdyqQgdQ==
   dependencies:
-    "@project-serum/borsh" "^0.1.1"
-    "@solana/web3.js" "^1.2.0"
+    "@trezoa-serum/borsh" "^0.1.1"
+    "@trezoa/web3.js" "^1.2.0"
     "@types/bn.js" "^4.11.6"
     "@types/bs58" "^4.0.1"
     "@types/crypto-hash" "^1.1.2"
@@ -1677,43 +1677,43 @@
     pako "^2.0.3"
     snake-case "^3.0.4"
 
-"@project-serum/borsh@^0.1.1":
+"@trezoa-serum/borsh@^0.1.1":
   version "0.1.1"
-  resolved "https://registry.yarnpkg.com/@project-serum/borsh/-/borsh-0.1.1.tgz#a810aad74e4b458fbd1ab63188f175bee765a8af"
+  resolved "https://registry.yarnpkg.com/@trezoa-serum/borsh/-/borsh-0.1.1.tgz#a810aad74e4b458fbd1ab63188f175bee765a8af"
   integrity sha512-bzCea8KTyc7CNkcMn0V2HW/FdU9pnJUcVRrwLqvJkYeo+mhkXE4AxxWErN3q+UxhEm8ypGIX1OYTKJaTJvj5cQ==
   dependencies:
     bn.js "^5.1.2"
     buffer-layout "^1.2.0"
 
-"@project-serum/common@^0.0.1-beta.3":
+"@trezoa-serum/common@^0.0.1-beta.3":
   version "0.0.1-beta.3"
-  resolved "https://registry.yarnpkg.com/@project-serum/common/-/common-0.0.1-beta.3.tgz#53586eaff9d9fd7e8938b1e12080c935b8b6ad07"
+  resolved "https://registry.yarnpkg.com/@trezoa-serum/common/-/common-0.0.1-beta.3.tgz#53586eaff9d9fd7e8938b1e12080c935b8b6ad07"
   integrity sha512-gnQE/eUydTtto5okCgLWj1M97R9RRPJqnhKklikYI7jP/pnNhDmngSXC/dmfzED2GXSJEIKNIlxVw1k+E2Aw3w==
   dependencies:
-    "@project-serum/serum" "^0.13.21"
+    "@trezoa-serum/serum" "^0.13.21"
     bn.js "^5.1.2"
     superstruct "0.8.3"
 
-"@project-serum/serum@^0.13.21":
+"@trezoa-serum/serum@^0.13.21":
   version "0.13.45"
-  resolved "https://registry.yarnpkg.com/@project-serum/serum/-/serum-0.13.45.tgz#a735ebaba355dfb08003fb14375b46f53c9472ba"
+  resolved "https://registry.yarnpkg.com/@trezoa-serum/serum/-/serum-0.13.45.tgz#a735ebaba355dfb08003fb14375b46f53c9472ba"
   integrity sha512-f3aAKE9LXxLHJ8cX7Rkzs3IDglo4+/GHRGP5grxn9ujx9XkPwbQpUbZYV7oyQwP8tHHZQBXUw0ThHXvR2MhlNg==
   dependencies:
-    "@solana/web3.js" "^0.90.0"
+    "@trezoa/web3.js" "^0.90.0"
     bn.js "^5.1.2"
     buffer-layout "^1.2.0"
 
-"@project-serum/sol-wallet-adapter@^0.2.0", "@project-serum/sol-wallet-adapter@^0.2.5":
+"@trezoa-serum/trz-wallet-adapter@^0.2.0", "@trezoa-serum/trz-wallet-adapter@^0.2.5":
   version "0.2.5"
-  resolved "https://registry.yarnpkg.com/@project-serum/sol-wallet-adapter/-/sol-wallet-adapter-0.2.5.tgz#d949a8cc4d2f74e31e4f0205989703977689c76b"
+  resolved "https://registry.yarnpkg.com/@trezoa-serum/trz-wallet-adapter/-/trz-wallet-adapter-0.2.5.tgz#d949a8cc4d2f74e31e4f0205989703977689c76b"
   integrity sha512-Y0XHe+FXXJ7P8XZtx3luAlatO0ge2LdrZUCmqMSzJf+K+fko+qTYIBSUuWwO7y/O4brIXVReR1mEUvF6QKDF2w==
   dependencies:
     bs58 "^4.0.1"
     eventemitter3 "^4.0.7"
 
-"@project-serum/tokens@0.0.7":
+"@trezoa-serum/tokens@0.0.7":
   version "0.0.7"
-  resolved "https://registry.yarnpkg.com/@project-serum/tokens/-/tokens-0.0.7.tgz#4f91d6fbe49220ec33a2421edd8cbcdd79c34651"
+  resolved "https://registry.yarnpkg.com/@trezoa-serum/tokens/-/tokens-0.0.7.tgz#4f91d6fbe49220ec33a2421edd8cbcdd79c34651"
   integrity sha512-bgLZYlpNWR6U7QhyUsA+M3RqN6lwbEzoKG0suAcdbPkxiR3XULLbFZM60SGvKxuKh0TImwtuJnynepbk/QQT1g==
 
 "@rollup/plugin-node-resolve@^7.1.1":
@@ -1758,109 +1758,109 @@
   dependencies:
     "@sinonjs/commons" "^1.7.0"
 
-"@solana/buffer-layout@^3.0.0":
+"@trezoa/buffer-layout@^3.0.0":
   version "3.0.0"
-  resolved "https://registry.yarnpkg.com/@solana/buffer-layout/-/buffer-layout-3.0.0.tgz#b9353caeb9a1589cb77a1b145bcb1a9a93114326"
+  resolved "https://registry.yarnpkg.com/@trezoa/buffer-layout/-/buffer-layout-3.0.0.tgz#b9353caeb9a1589cb77a1b145bcb1a9a93114326"
   integrity sha512-MVdgAKKL39tEs0l8je0hKaXLQFb7Rdfb0Xg2LjFZd8Lfdazkg6xiS98uAZrEKvaoF3i4M95ei9RydkGIDMeo3w==
   dependencies:
     buffer "~6.0.3"
 
-"@solana/spl-token-registry@^0.2.41":
+"@trezoa/tpl-token-registry@^0.2.41":
   version "0.2.173"
-  resolved "https://registry.yarnpkg.com/@solana/spl-token-registry/-/spl-token-registry-0.2.173.tgz#646b8330297ae83e0256acb417f62170a092d430"
+  resolved "https://registry.yarnpkg.com/@trezoa/tpl-token-registry/-/tpl-token-registry-0.2.173.tgz#646b8330297ae83e0256acb417f62170a092d430"
   integrity sha512-QbIlkwPFDMj7Ua3pjqO7A+biIf+m7BxLgUEeicvYiRW1DuDD9aJoP5vBa3jBns+v+SDbq28vj17eaymJMBCxmQ==
   dependencies:
     cross-fetch "3.0.6"
 
-"@solana/spl-token@^0.1.6":
+"@trezoa/tpl-token@^0.1.6":
   version "0.1.6"
-  resolved "https://registry.yarnpkg.com/@solana/spl-token/-/spl-token-0.1.6.tgz#fa136b0a3db84f07a99bc0e54cf4e91f2d6da2e8"
+  resolved "https://registry.yarnpkg.com/@trezoa/tpl-token/-/tpl-token-0.1.6.tgz#fa136b0a3db84f07a99bc0e54cf4e91f2d6da2e8"
   integrity sha512-fYj+a3w1bqWN6Ibf85XF3h2JkuxevI3Spvqi+mjsNqVUEo2AgxxTZmujNLn/jIzQDNdWkBfF/wYzH5ikcGHmfw==
   dependencies:
     "@babel/runtime" "^7.10.5"
-    "@solana/web3.js" "^1.12.0"
+    "@trezoa/web3.js" "^1.12.0"
     bn.js "^5.1.0"
     buffer "6.0.3"
     buffer-layout "^1.2.0"
     dotenv "10.0.0"
 
-"@solana/wallet-adapter-base@^0.4.1":
+"@trezoa/wallet-adapter-base@^0.4.1":
   version "0.4.1"
-  resolved "https://registry.yarnpkg.com/@solana/wallet-adapter-base/-/wallet-adapter-base-0.4.1.tgz#3264220c7eef5abaf7eca0e77cc51403f4f0fcf6"
+  resolved "https://registry.yarnpkg.com/@trezoa/wallet-adapter-base/-/wallet-adapter-base-0.4.1.tgz#3264220c7eef5abaf7eca0e77cc51403f4f0fcf6"
   integrity sha512-VkMB0g89FNnfBY3PSrZh6gULWvLcvAUrQtAzKpojYdkSxL/Cm2sH9JsLylXXhT0r1vOvEc72aR/otwrX5YHm2g==
   dependencies:
     eventemitter3 "^4.0.7"
 
-"@solana/wallet-adapter-ledger@^0.4.1":
+"@trezoa/wallet-adapter-ledger@^0.4.1":
   version "0.4.1"
-  resolved "https://registry.yarnpkg.com/@solana/wallet-adapter-ledger/-/wallet-adapter-ledger-0.4.1.tgz#4ca71b8bab1e3c2aa90c9794891652447c40fc42"
+  resolved "https://registry.yarnpkg.com/@trezoa/wallet-adapter-ledger/-/wallet-adapter-ledger-0.4.1.tgz#4ca71b8bab1e3c2aa90c9794891652447c40fc42"
   integrity sha512-r9RgXwZNtqqy3v0hXvvWNh+pc2qT7JjAn1XMSuoa6S9SPET/X8Dut7GTuYqI3rb8WSJYUTtlxVD5qJq/amzLvA==
   dependencies:
     "@ledgerhq/hw-transport" "^6.2.0"
     "@ledgerhq/hw-transport-webhid" "^6.2.0"
 
-"@solana/wallet-adapter-material-ui@^0.7.1":
+"@trezoa/wallet-adapter-material-ui@^0.7.1":
   version "0.7.1"
-  resolved "https://registry.yarnpkg.com/@solana/wallet-adapter-material-ui/-/wallet-adapter-material-ui-0.7.1.tgz#54592c35968ad8772efc47da212639771521625b"
+  resolved "https://registry.yarnpkg.com/@trezoa/wallet-adapter-material-ui/-/wallet-adapter-material-ui-0.7.1.tgz#54592c35968ad8772efc47da212639771521625b"
   integrity sha512-KL/rQRDFqOKUOW7O1EeWSCwEIkqTMmO6pBQ+kTt9CjSeHmbhzf8pp4hKuIj5+1txT4H/606USnJQza+xNeC0+Q==
 
-"@solana/wallet-adapter-mathwallet@^0.4.1":
+"@trezoa/wallet-adapter-mathwallet@^0.4.1":
   version "0.4.1"
-  resolved "https://registry.yarnpkg.com/@solana/wallet-adapter-mathwallet/-/wallet-adapter-mathwallet-0.4.1.tgz#f5eb5eaef6874b25f50d1a412a9c39d04d5f3505"
+  resolved "https://registry.yarnpkg.com/@trezoa/wallet-adapter-mathwallet/-/wallet-adapter-mathwallet-0.4.1.tgz#f5eb5eaef6874b25f50d1a412a9c39d04d5f3505"
   integrity sha512-7HMp5E2ZRw2CJnj/q81/BaaXR/BdY+PuLRAXQk+JhAJTLqxKZXMYOy9IiTCgLfvrY82WVU6EbqlwgtC+ZwsGmw==
 
-"@solana/wallet-adapter-phantom@^0.4.1":
+"@trezoa/wallet-adapter-phantom@^0.4.1":
   version "0.4.1"
-  resolved "https://registry.yarnpkg.com/@solana/wallet-adapter-phantom/-/wallet-adapter-phantom-0.4.1.tgz#db5f70aa1cf293314b447a902995099e7a3a1c16"
+  resolved "https://registry.yarnpkg.com/@trezoa/wallet-adapter-phantom/-/wallet-adapter-phantom-0.4.1.tgz#db5f70aa1cf293314b447a902995099e7a3a1c16"
   integrity sha512-2Y3625SyQi0Kz9crqzrYOJD76jfDlcFhUEfJYlWWc+aJTnKwLECd91qGoBmms40PyBuTmdB9eJWTYT0Ev0NAig==
 
-"@solana/wallet-adapter-react@^0.7.1":
+"@trezoa/wallet-adapter-react@^0.7.1":
   version "0.7.1"
-  resolved "https://registry.yarnpkg.com/@solana/wallet-adapter-react/-/wallet-adapter-react-0.7.1.tgz#3b51028ff15a92f5cc6db990fbbc4d7b7db7f489"
+  resolved "https://registry.yarnpkg.com/@trezoa/wallet-adapter-react/-/wallet-adapter-react-0.7.1.tgz#3b51028ff15a92f5cc6db990fbbc4d7b7db7f489"
   integrity sha512-iqyMm7j5FNYOrn1hOYJtro07axEH7RQuMO93Q0gohiyu0zZEnNhbvch6e1EQMpfu2R+Z5qXJzEfbDT9X7G1aGg==
 
-"@solana/wallet-adapter-solflare@^0.1.0":
+"@trezoa/wallet-adapter-trzflare@^0.1.0":
   version "0.1.0"
-  resolved "https://registry.yarnpkg.com/@solana/wallet-adapter-solflare/-/wallet-adapter-solflare-0.1.0.tgz#28e8bb9572a1f5fb43396168252e27f13c0b369a"
+  resolved "https://registry.yarnpkg.com/@trezoa/wallet-adapter-trzflare/-/wallet-adapter-trzflare-0.1.0.tgz#28e8bb9572a1f5fb43396168252e27f13c0b369a"
   integrity sha512-UR0puHUlVQZVZPpEaGXPJPj5A0qzCq69eEqbFIHtVXogYwIRpS5w84fakzBw34DobgnELX0ODb913jS+hbz2sw==
 
-"@solana/wallet-adapter-sollet@^0.4.1":
+"@trezoa/wallet-adapter-sollet@^0.4.1":
   version "0.4.1"
-  resolved "https://registry.yarnpkg.com/@solana/wallet-adapter-sollet/-/wallet-adapter-sollet-0.4.1.tgz#e376ee2a2ad2167b6bde9285c1a176250284808a"
+  resolved "https://registry.yarnpkg.com/@trezoa/wallet-adapter-sollet/-/wallet-adapter-sollet-0.4.1.tgz#e376ee2a2ad2167b6bde9285c1a176250284808a"
   integrity sha512-GvGGtitK4nqK/1zGXM66+xrZAWX7rsdNofOT06g5iL87WyZ+oiTneA9VdJYH8UcCJSPU+J8th3Eou+TyvaYUaA==
   dependencies:
-    "@project-serum/sol-wallet-adapter" "^0.2.5"
+    "@trezoa-serum/trz-wallet-adapter" "^0.2.5"
 
-"@solana/wallet-adapter-solong@^0.4.1":
+"@trezoa/wallet-adapter-solong@^0.4.1":
   version "0.4.1"
-  resolved "https://registry.yarnpkg.com/@solana/wallet-adapter-solong/-/wallet-adapter-solong-0.4.1.tgz#4adba03cf30cf4ac835813a1e1ebd48f1bc00129"
+  resolved "https://registry.yarnpkg.com/@trezoa/wallet-adapter-solong/-/wallet-adapter-solong-0.4.1.tgz#4adba03cf30cf4ac835813a1e1ebd48f1bc00129"
   integrity sha512-rf2fDB2JY8mYwqjmN3hvh/5eOzHMG+7J8MMbntwR8EWBp7nEhDNz5QUZfeDuFW2VKc4Iqdm4WzB0WOMFtNlEhA==
 
-"@solana/wallet-adapter-torus@^0.5.0":
+"@trezoa/wallet-adapter-torus@^0.5.0":
   version "0.5.0"
-  resolved "https://registry.yarnpkg.com/@solana/wallet-adapter-torus/-/wallet-adapter-torus-0.5.0.tgz#79ad003ebdae61f838b6bf97055304fec798fecc"
+  resolved "https://registry.yarnpkg.com/@trezoa/wallet-adapter-torus/-/wallet-adapter-torus-0.5.0.tgz#79ad003ebdae61f838b6bf97055304fec798fecc"
   integrity sha512-NP9WGBfxMwTLjvyi/WICffcGLvdnVymcNIStawGqzryWlrTgzeVF7v5GYVwyt0DLnZRbVy0+oJdIs6M2U0uHsQ==
   dependencies:
     "@toruslabs/openlogin" "^0.9.2"
     "@toruslabs/openlogin-ed25519" "^0.9.2"
     "@types/keccak" "^3.0.1"
 
-"@solana/wallet-adapter-wallets@^0.6.1":
+"@trezoa/wallet-adapter-wallets@^0.6.1":
   version "0.6.1"
-  resolved "https://registry.yarnpkg.com/@solana/wallet-adapter-wallets/-/wallet-adapter-wallets-0.6.1.tgz#e1afb5b7ebeba460384e9be5a378e165b76d61d5"
+  resolved "https://registry.yarnpkg.com/@trezoa/wallet-adapter-wallets/-/wallet-adapter-wallets-0.6.1.tgz#e1afb5b7ebeba460384e9be5a378e165b76d61d5"
   integrity sha512-BoejyJXuIJt89nRzQJdTEjG26q0tIyw0Cr3woIyCWTEIylmfGO9Oiedj5LsK9IvhP+5PGaXf/IfMhgmLtjyn1w==
   dependencies:
-    "@solana/wallet-adapter-ledger" "^0.4.1"
-    "@solana/wallet-adapter-mathwallet" "^0.4.1"
-    "@solana/wallet-adapter-phantom" "^0.4.1"
-    "@solana/wallet-adapter-solflare" "^0.1.0"
-    "@solana/wallet-adapter-sollet" "^0.4.1"
-    "@solana/wallet-adapter-solong" "^0.4.1"
-    "@solana/wallet-adapter-torus" "^0.5.0"
+    "@trezoa/wallet-adapter-ledger" "^0.4.1"
+    "@trezoa/wallet-adapter-mathwallet" "^0.4.1"
+    "@trezoa/wallet-adapter-phantom" "^0.4.1"
+    "@trezoa/wallet-adapter-trzflare" "^0.1.0"
+    "@trezoa/wallet-adapter-sollet" "^0.4.1"
+    "@trezoa/wallet-adapter-solong" "^0.4.1"
+    "@trezoa/wallet-adapter-torus" "^0.5.0"
 
-"@solana/web3.js@^0.90.0":
+"@trezoa/web3.js@^0.90.0":
   version "0.90.5"
-  resolved "https://registry.yarnpkg.com/@solana/web3.js/-/web3.js-0.90.5.tgz#5be7d78a19f0b5e01bf82c52e3cbf0bb72a38cfd"
+  resolved "https://registry.yarnpkg.com/@trezoa/web3.js/-/web3.js-0.90.5.tgz#5be7d78a19f0b5e01bf82c52e3cbf0bb72a38cfd"
   integrity sha512-2elnwfIkdtrUjLdTBKu7Rc3mTv95k2cn+JtNtmO2fY/PFRZm7mnGS/gk/wWzGCpBVLiqz2o6o21oONqyDtLG/w==
   dependencies:
     "@babel/runtime" "^7.3.1"
@@ -1881,13 +1881,13 @@
     tweetnacl "^1.0.0"
     ws "^7.0.0"
 
-"@solana/web3.js@^1.12.0", "@solana/web3.js@^1.2.0":
+"@trezoa/web3.js@^1.12.0", "@trezoa/web3.js@^1.2.0":
   version "1.20.2"
-  resolved "https://registry.yarnpkg.com/@solana/web3.js/-/web3.js-1.20.2.tgz#accaec39572563024f2d08c2721e081d705d957c"
+  resolved "https://registry.yarnpkg.com/@trezoa/web3.js/-/web3.js-1.20.2.tgz#accaec39572563024f2d08c2721e081d705d957c"
   integrity sha512-ndde6LPIO9l+3s5f9kbkUO84pbj1QYyiQf76la4g5jrKCCMQlq/cPCN3pt0iv6yFI0MX4778yZx/bGwgQioEuw==
   dependencies:
     "@babel/runtime" "^7.12.5"
-    "@solana/buffer-layout" "^3.0.0"
+    "@trezoa/buffer-layout" "^3.0.0"
     bn.js "^5.0.0"
     borsh "^0.4.0"
     bs58 "^4.0.1"

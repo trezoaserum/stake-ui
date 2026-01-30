@@ -18,8 +18,8 @@ import TableBody from '@material-ui/core/TableBody';
 import TableCell from '@material-ui/core/TableCell';
 import TableRow from '@material-ui/core/TableRow';
 import Collapse from '@material-ui/core/Collapse';
-import { PublicKey, SYSVAR_CLOCK_PUBKEY } from '@solana/web3.js';
-import { TokenInstructions } from '@project-serum/serum';
+import { PublicKey, SYSVAR_CLOCK_PUBKEY } from '@trezoa/web3.js';
+import { TokenInstructions } from '@trezoa-serum/serum';
 import { ProgramAccount, State as StoreState } from '../../store/reducer';
 import { Network } from '../../store/config';
 import { useWallet } from '../common/WalletProvider';
@@ -299,7 +299,7 @@ export default function VestingAccountCard(props: VestingAccountCardProps) {
               primary={
                 <Link
                   href={
-                    `https://explorer.solana.com/account/${vesting.publicKey.toBase58()}` +
+                    `https://explorer.trezoa.com/account/${vesting.publicKey.toBase58()}` +
                     urlSuffix
                   }
                   target="_blank"

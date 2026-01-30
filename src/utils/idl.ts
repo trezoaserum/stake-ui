@@ -1,5 +1,5 @@
 import { struct, Layout } from 'buffer-layout';
-import { rustEnum } from '@project-serum/borsh';
+import { rustEnum } from '@trezoa-serum/borsh';
 
 // Simplified since we only use the SetBuffer variant.
 export type IdlInstruction =

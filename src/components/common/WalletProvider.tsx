@@ -11,21 +11,21 @@ import {
   Transaction,
   Connection,
   ConfirmOptions,
-} from "@solana/web3.js";
-import { Provider } from "@project-serum/common";
-import { Program } from "@project-serum/anchor";
-import { WalletProvider as SolanaWalletProvider } from "@solana/wallet-adapter-react";
+} from "@trezoa/web3.js";
+import { Provider } from "@trezoa-serum/common";
+import { Program } from "@trezoa-serum/trezoaanchor";
+import { WalletProvider as SolanaWalletProvider } from "@trezoa/wallet-adapter-react";
 import {
   getPhantomWallet,
   getSolflareWallet,
   getSolletWallet,
-} from "@solana/wallet-adapter-wallets";
+} from "@trezoa/wallet-adapter-wallets";
 import { State as StoreState } from "../../store/reducer";
 import LockupIdl from "../../idl/lockup";
 import RegistryIdl from "../../idl/registry";
 import MultisigIdl from "../../idl/multisig";
-import { useWallet as useSolana } from "@solana/wallet-adapter-react";
-import { WalletAdapter } from "@solana/wallet-adapter-base";
+import { useWallet as useSolana } from "@trezoa/wallet-adapter-react";
+import { WalletAdapter } from "@trezoa/wallet-adapter-base";
 
 export function useWallet(): WalletContextValues {
   const w = useContext(WalletContext);

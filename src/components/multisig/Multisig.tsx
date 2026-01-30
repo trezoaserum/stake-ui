@@ -48,8 +48,8 @@ import {
   PublicKey,
   SYSVAR_RENT_PUBKEY,
   SYSVAR_CLOCK_PUBKEY,
-} from '@solana/web3.js';
-import * as anchor from '@project-serum/anchor';
+} from '@trezoa/web3.js';
+import * as trezoaanchor from '@trezoa-serum/trezoaanchor';
 import { useWallet } from '../common/WalletProvider';
 import { ViewTransactionOnExplorerButton } from '../common/Notification';
 import * as idl from '../../utils/idl';
@@ -1092,7 +1092,7 @@ function UpgradeIdlListItemDetails({
     });
     const programAddr = new PublicKey(programId as string);
     const bufferAddr = new PublicKey(buffer as string);
-    const idlAddr = await anchor.utils.idlAddress(programAddr);
+    const idlAddr = await trezoaanchor.utils.idlAddress(programAddr);
     const [multisigSigner] = await PublicKey.findProgramAddress(
       [multisig.toBuffer()],
       multisigClient.programId,

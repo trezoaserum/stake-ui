@@ -1,7 +1,7 @@
 import React from 'react';
 import { useSelector } from 'react-redux';
 import Button from '@material-ui/core/Button';
-import { TransactionSignature } from '@solana/web3.js';
+import { TransactionSignature } from '@trezoa/web3.js';
 import { State as StoreState } from '../../store/reducer';
 
 type Props = {
@@ -45,9 +45,9 @@ export function ViewTransactionOnExplorerButton(props: Props) {
       component="a"
       target="_blank"
       rel="noopener"
-      href={`https://explorer.solana.com/tx/${signature}` + urlSuffix}
+      href={`https://explorer.trezoa.com/tx/${signature}` + urlSuffix}
     >
-      View on Solana Explorer
+      View on Trezoa Explorer
     </Button>
   );
 }

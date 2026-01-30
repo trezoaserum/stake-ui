@@ -1,5 +1,5 @@
 import { struct, Layout } from 'buffer-layout';
-import { publicKey, rustEnum } from '@project-serum/borsh';
+import { publicKey, rustEnum } from '@trezoa-serum/borsh';
 
 // Simplified since we only use the Upgrade variant.
 export type UpgradeableLoaderInstruction =

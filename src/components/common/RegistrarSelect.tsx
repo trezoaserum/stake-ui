@@ -2,7 +2,7 @@ import React from 'react';
 import { useSelector, useDispatch } from 'react-redux';
 import Select from '@material-ui/core/Select';
 import MenuItem from '@material-ui/core/MenuItem';
-import { TokenInfo } from '@solana/spl-token-registry';
+import { TokenInfo } from '@trezoa/tpl-token-registry';
 import { useTokenInfos } from '../../utils/tokens';
 import { State as StoreState, ProgramAccount } from '../../store/reducer';
 import { Network } from '../../store/config';

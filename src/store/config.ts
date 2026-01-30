@@ -1,4 +1,4 @@
-import { PublicKey } from '@solana/web3.js';
+import { PublicKey } from '@trezoa/web3.js';
 
 type Networks = { [label: string]: Network };
 
@@ -28,8 +28,8 @@ export const networks: Networks = {
   mainnet: {
     // Cluster.
     label: 'Mainnet Beta',
-    url: 'https://api.mainnet-beta.solana.com',
-    //url: 'https://api.mainnet-beta.solana.com',
+    url: 'https://api.mainnet-beta.trezoa.com',
+    //url: 'https://api.mainnet-beta.trezoa.com',
     explorerClusterSuffix: '',
 
     srmFaucet: null,
@@ -60,7 +60,7 @@ export const networks: Networks = {
   devnet: {
     // Cluster.
     label: 'Devnet',
-    url: 'https://api.devnet.solana.com',
+    url: 'https://api.devnet.trezoa.com',
     explorerClusterSuffix: 'devnet',
 
     srmFaucet: null,

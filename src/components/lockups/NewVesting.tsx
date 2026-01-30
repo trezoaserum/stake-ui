@@ -8,9 +8,9 @@ import {
   SystemProgram,
   SYSVAR_RENT_PUBKEY,
   SYSVAR_CLOCK_PUBKEY,
-} from '@solana/web3.js';
-import { TokenInstructions } from '@project-serum/serum';
-import { createTokenAccountInstrs } from '@project-serum/common';
+} from '@trezoa/web3.js';
+import { TokenInstructions } from '@trezoa-serum/serum';
+import { createTokenAccountInstrs } from '@trezoa-serum/common';
 import TextField from '@material-ui/core/TextField';
 import Button from '@material-ui/core/Button';
 import FormControl from '@material-ui/core/FormControl';

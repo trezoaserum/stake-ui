@@ -1,6 +1,6 @@
-import { PublicKey } from '@solana/web3.js';
-import { AccountInfo as TokenAccount } from '@solana/spl-token';
-import { ProgramAccount as CommonProgramAccount } from '@project-serum/common';
+import { PublicKey } from '@trezoa/web3.js';
+import { AccountInfo as TokenAccount } from '@trezoa/tpl-token';
+import { ProgramAccount as CommonProgramAccount } from '@trezoa-serum/common';
 import { Action, ActionType } from './actions';
 import { networks, Network } from './config';
 

@@ -23,12 +23,12 @@ export default function Footer() {
       <div style={{ marginLeft: 'auto', marginRight: 'auto', display: 'flex' }}>
         <FooterButton
           href={
-            'https://github.com/project-serum/anchor/blob/master/examples/lockup/docs/staking.md'
+            'https://github.com/trezoa-serum/trezoaanchor/blob/master/examples/lockup/docs/staking.md'
           }
           label={'Technical Documentation'}
         />
         <FooterButton
-          href={'https://github.com/project-serum/awesome-serum'}
+          href={'https://github.com/trezoa-serum/awesome-serum'}
           label={'Developer Resources'}
         />
         <FooterButton
@@ -37,12 +37,12 @@ export default function Footer() {
         />
         <FooterButton href={'https://t.me/ProjectSerum'} label={'Telegram'} />
         <FooterButton
-          href={'https://github.com/project-serum'}
+          href={'https://github.com/trezoa-serum'}
           label={'GitHub'}
         />
         <FooterButton
           href={'https://solanabeach.io/'}
-          label={'Solana Network'}
+          label={'Trezoa Network'}
           isEnd={true}
         />
       </div>

@@ -16,14 +16,14 @@ import FormHelperText from '@material-ui/core/FormHelperText';
 import FormControl from '@material-ui/core/FormControl';
 import InputLabel from '@material-ui/core/InputLabel';
 import Select from '@material-ui/core/Select';
-import * as serumCmn from '@project-serum/common';
-import { TokenInstructions } from '@project-serum/serum';
+import * as serumCmn from '@trezoa-serum/common';
+import { TokenInstructions } from '@trezoa-serum/serum';
 import {
   Account,
   PublicKey,
   SYSVAR_CLOCK_PUBKEY,
   SYSVAR_RENT_PUBKEY,
-} from '@solana/web3.js';
+} from '@trezoa/web3.js';
 import { useWallet } from '../../components/common/WalletProvider';
 import { State as StoreState } from '../../store/reducer';
 import OwnedTokenAccountsSelect from '../common/OwnedTokenAccountsSelect';
